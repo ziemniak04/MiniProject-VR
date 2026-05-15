@@ -1,0 +1,5 @@
+﻿Source: OpenGameArt - Sci-Fi interface textures
+Author: rubberduck
+URL: https://opengameart.org/content/sci-fi-interface-textures
+License: CC0 1.0 Universal
+Downloaded for Neon Labyrinth 2084 Unity project.
